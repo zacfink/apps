@@ -17,7 +17,7 @@ Rather not? Every download has a **Make it yours** folder with all the code. It 
 ## Good to know
 
 - **Set** reads the trackpad in a way Apple doesn't officially support, so a macOS update could break it.
-- **Claude Status** adds a hook to Claude Code's settings when you press Connect. It saves a backup first, and you can remove it.
+- **Claude Status** adds a hook to Claude Code's settings when you press Connect. It saves a backup first. To undo it, run `python3 "/Applications/Claude Status.app/Contents/Resources/install.py" --remove`.
 - Set and Whiteboard need macOS 13. Boards and Claude Status need macOS 14.
 
 Something broke? [Tell me](https://github.com/zacfink/apps/issues). [MIT licensed](LICENSE).
