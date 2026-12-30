@@ -1,4 +1,4 @@
-# Mac apps, in beta
+# Mac apps, in alpha
 
 Small apps I made for myself. They're free, and I'd like to know what breaks.
 
