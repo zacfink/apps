@@ -1,0 +1,23 @@
+name: Cold test
+# Downloads each app from a release onto a Mac that has never seen it, and opens it.
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: Release to test, required: true }
+permissions: { contents: write }   # write, so it can also see a draft release
+jobs:
+  open:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-14, macos-15-intel]
+        app: [Set, Whiteboard, Boards, Claude-Status]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env: { GH_TOKEN: "${{ github.token }}", TAG: "${{ inputs.tag }}", ZIP: "${{ matrix.app }}.zip" }
+        run: gh release download "$TAG" -p "$ZIP" && zsh cold-test.sh "$ZIP"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: "${{ matrix.app }}-${{ matrix.os }}", path: "*.png" }
