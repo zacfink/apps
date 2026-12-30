@@ -1,12 +1,12 @@
-# Mac apps, in alpha
+# Mac apps
 
-Small apps I made for myself. They're free, and I'd like to know what breaks.
+Small apps I made for myself. They're free, and I'd like to know what breaks. **Alpha** works but is rough. **Beta** has most features in and needs people to find the bugs.
 
 | | |
 |---|---|
-| <img src="docs/set.png" width="400" alt="Set: two song waveforms above a pair of decks and a mixer"> | **Set.** Mix two songs with your trackpad. Hold a key, and your fingers become the faders.<br><br>**[Download](https://github.com/zacfink/apps/releases/latest/download/Set.zip)** |
-| <img src="docs/whiteboard.png" width="400" alt="Whiteboard: a drawing of sound waves with a slider"> | **Whiteboard.** Your AI assistant draws in a window, and you draw back. Works with Claude Code, Codex or anything that can run a command.<br><br>**[Download](https://github.com/zacfink/apps/releases/latest/download/Whiteboard.zip)**, and [Boards](https://github.com/zacfink/apps/releases/latest/download/Boards.zip) if you want to keep every drawing |
-| <img src="docs/claude-status.png" width="400" alt="Claude Status: menu bar badges for running, waiting, done and idle"> | **Claude Status.** See what Claude Code is doing from your menu bar.<br><br>**[Download](https://github.com/zacfink/apps/releases/latest/download/Claude-Status.zip)** |
+| <img src="docs/set.png" width="400" alt="Set: two song waveforms above a pair of decks and a mixer"> | **Set** (alpha). Mix two songs with your trackpad. Hold a key, and your fingers become the faders.<br><br>**[Download](https://github.com/zacfink/apps/releases/latest/download/Set.zip)** |
+| <img src="docs/whiteboard.png" width="400" alt="Whiteboard: a drawing of sound waves with a slider"> | **Whiteboard** (beta). Your AI assistant draws in a window, and you draw back. Works with Claude Code, Codex or anything that can run a command.<br><br>**[Download](https://github.com/zacfink/apps/releases/latest/download/Whiteboard.zip)**, and [Boards](https://github.com/zacfink/apps/releases/latest/download/Boards.zip) if you want to keep every drawing |
+| <img src="docs/claude-status.png" width="400" alt="Claude Status: menu bar badges for running, waiting, done and idle"> | **Claude Status** (beta). See what Claude Code is doing from your menu bar.<br><br>**[Download](https://github.com/zacfink/apps/releases/latest/download/Claude-Status.zip)** |
 
 ## The first time you open one
 
